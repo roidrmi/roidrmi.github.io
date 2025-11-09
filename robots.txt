@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://roidrmi.github.io/roidrmi/sitemap.txt
